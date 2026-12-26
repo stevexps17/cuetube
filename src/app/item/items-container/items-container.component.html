@@ -24,7 +24,7 @@
             </div>
             <div>
                 @if (!item.disabled) {
-                    <button class="btn btn-default">⋮</button>
+                    <button class="btn btn-default" (click)="stopPropagation($event); click3Dots.emit(item);">⋮</button>
                 }
             </div>
         </div>
